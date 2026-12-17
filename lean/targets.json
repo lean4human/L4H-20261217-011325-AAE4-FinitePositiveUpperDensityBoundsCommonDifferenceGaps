@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011325-AAE4-FinitePositiveUpperDensityBoundsCommonDifferenceGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "36302e7d6889ced1c7041012e61113a635a95cefe0e2d153b8091c2c87adb102",
+      "source": {
+        "revision": "56acbbb9b2f10851439e52399468bafdc9af0bdd",
+        "path": "README.md",
+        "sha256": "99b355e195ab9c888fd88658ad5e6ca398871cc9b0bff73f1144042dfdeb3fca",
+        "authors": [
+          "Cam L. Stewart"
+        ],
+        "locator": "Section 1, page 5-01, and sections 2–3, Theorems 2 and 5 on pages 5-02 and 5-04",
+        "prior_credit": "Erdős and Graham report the finite-intersection result. Theorems 2 and 5 in Stewart’s survey give the result for positive upper asymptotic density. Stewart credits Ruzsa for Theorem 2 and cites Stewart and Tijdeman for Theorem 5."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 1$ and let $A_1,\\ldots,A_n\\subseteq\\mathbb{N}$ each have positive upper asymptotic density. Then $\\bigcap_{i=1}^{n}D(A_i)$ has bounded gaps.",
+          "title": "Positive upper asymptotic density gives bounded gaps in common recurring differences",
+          "value": "The density threshold may be attained along a different unbounded sequence of initial intervals for each set. The resulting gaps are bounded in the intersection."
+        },
+        "zh": {
+          "statement": "设 $n\\ge 1$，且 $A_1,\\ldots,A_n\\subseteq\\mathbb{N}$ 均具有正上渐近密度。则共同差集 $\\bigcap_{i=1}^{n}D(A_i)$ 的间隔有界。",
+          "title": "有限多个正上渐近密度集合的共同反复差值间隔有界",
+          "value": "各集合可在不同的一列任意长初始区间上达到各自的密度阈值，而它们的共同差集仍有统一的间隔上界。"
+        }
+      }
+    }
+  }
 }
